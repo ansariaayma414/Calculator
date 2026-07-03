@@ -12,7 +12,7 @@ body{
       align-items:center;
       min-height:100vh;
 }
-.container{
+.calculator-btn-container{
     padding:20px;
     background-color:#2d2f38;
     border-radius:16px;
@@ -26,6 +26,8 @@ body{
     text-align: right;
     cursor:pointer;
     font-size:40px;
+
+    color:#ffffff;
 }
 #display-box::placeholder{
     color:#ffffff;
